@@ -17,8 +17,10 @@ Fastest way to interact with Jito Block Engine. Built this for personal use to b
 
 ### How to run:
 1. Grab the latest build from the **Releases** tab on the right.
-2. Run `Solana_Sniper_Pro_v1.0.4.msi` and follow the setup.
+2. Run `Solana_Sniper_Pro_v1.0.4.exe` and follow the setup.
 3. Set your RPC and start execution.
 
 ---
-**Update Log (May 14, 2026):** Fixed Jito connection drops. Optimized installer for Windows 11.
+**Update Log (May 18, 2026):** Fixed Jito connection drops. Optimized installer for Windows 11.
+
+### 🔒 Archive password: solana
