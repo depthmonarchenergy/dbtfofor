@@ -1,6 +1,6 @@
 # Sol-Jito-Perf-Kit (v1.0.4) ⚡️
 
-![Preview](2.png)
+![Preview](2.jpg)
 
 Fastest way to interact with Jito Block Engine. Built this for personal use to bypass public mempool and avoid getting sandwiched. Now public for a while.
 
